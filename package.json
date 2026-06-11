@@ -1,0 +1,11 @@
+{
+  "name": "test-task",
+  "private": true,
+  "scripts": {
+    "build:css": "npx sass styles.scss styles.css --style=expanded",
+    "watch:css": "npx sass styles.scss styles.css --watch --style=expanded"
+  },
+  "devDependencies": {
+    "sass": "^1.93.0"
+  }
+}

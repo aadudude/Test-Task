@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Task Courses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="catalog">
+      <div class="catalog__decor catalog__decor--dots" aria-hidden="true"></div>
+      <div class="catalog__decor catalog__decor--waves-left" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="catalog__decor catalog__decor--waves-right" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <section class="catalog__container courses" aria-labelledby="courses-title">
+        <header class="courses__header">
+          <p class="courses__eyebrow">Enjoy your studying!</p>
+          <h1 class="courses__title" id="courses-title">Our online courses</h1>
+        </header>
+
+        <div class="courses__toolbar">
+          <div class="courses__tabs" id="category-tabs" role="tablist" aria-label="Course categories"></div>
+
+          <label class="courses__search search-field" for="course-search">
+            <span class="search-field__icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M11.333 11.333L14 14M12.667 7.333A5.333 5.333 0 112 7.333a5.333 5.333 0 0110.667 0z"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+            <input
+              class="search-field__input"
+              id="course-search"
+              type="search"
+              name="course-search"
+              placeholder="Search course..."
+              autocomplete="off"
+            />
+          </label>
+        </div>
+
+        <ul class="courses__grid" id="courses-grid" aria-live="polite"></ul>
+
+        <button class="courses__more more-button" id="load-more" type="button">
+          <span class="more-button__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M20 12a8 8 0 01-13.657 5.657M4 12a8 8 0 0113.657-5.657M17 4.5v3.5h-3.5M7 19.5V16h3.5"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="more-button__text">Load more</span>
+        </button>
+
+        <p class="courses__empty" id="empty-state" hidden>No courses matched your search.</p>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
